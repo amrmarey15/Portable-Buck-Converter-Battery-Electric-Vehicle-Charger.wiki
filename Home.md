@@ -14,11 +14,15 @@ To summarize briefly, the there is a strong trade-off between the magnitude of t
 
 The values of the capacitance (C) and inductance (L) control the voltage and current ripples of the BEV respectively. As such, reasonable values for C and L are: C = 1 mF and L = 750 μH. These values will allow for low ripples while being economically sustainable and of reasonable size. 
 
-Next is to figure out the model of BEV voltage. The battery of the EV modeled in this project is modeled after the Tesla Model S battery. The 
+Next is to figure out the model of BEV voltage. The battery of the EV modeled in this project is modeled after the Tesla Model S battery. The Tesla Model S consists of 16 modules in series, where each module consists of 74 submodules in parallel, and each submodule consists of 6 [Panasonic NCR18650B](https://eu.nkon.nl/panasonic-ncr18650b-made-in-japan.html) battery cells. As seen from the data sheet of the Panasonic NCR18650B battery cell, each cell has a nominal voltage of 3.6V and the rated capacity is 3.250Ah. As such it can be shown that the nominal voltage of the Tesla Model S battery consists of ___ and its capacity is ____. 
 
 ### Control 
 The current flowing to the BEV is controlled through PID control of the inductor current. The reference current for the BEV is set to 50A in the model, however this value maybe increased or decreased depending on application. The parameters for the PID were found from the Frequency Response Based PID Tuner from the Simulink Control Design toolbox. The optimal parameters were found to be approximately Kp = 0.007, Ki = 10.5, Kd = 0. The measurement delay block at the feedback of the inductor current serves the purpose of avoiding an [algebraic loop](https://www.mathworks.com/help/simulink/ug/algebraic-loops.html), which would slow down simulation speed drastically.
 
+### Thermal Modelling:
+
+### Battery Management System:
+In order
 
 ## BCEVC Models:
 We have created three separate models on Simulink for the BCEVC. Each model is stored in a separate Simulink file for clarity and each model has its own advantages and disadvantages. The first model (foun) is the 
