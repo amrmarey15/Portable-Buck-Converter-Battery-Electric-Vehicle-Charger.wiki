@@ -29,8 +29,10 @@ The battery management system (BMS) in any EV is needed to estimate the state of
 We have created three separate models on Simulink for the BCEVC. Each model is stored in a separate Simulink file for clarity and each model has its own advantages and disadvantages. Model I is found in the BCEVC_Model_I.slx file. Model II is found in the BCEVC_Model_II.slx file. Model III is found in the BCEVC_Model_III.slx file.
 
 ### Model I:
+Model I utilizes the [Simscape Electrical Specialized Power Systems (SESPS)](https://www.mathworks.com/help/physmod/sps/specialized-power-systems.html?s_tid=CRUX_lftnav) platform on Simulink to model the electrical behavior of buck converter power electronics charging circuit. While this model provides fast simulation speed, it does not include details on the other aspects such thermal analysis and the battery management system. 
 
 ### Model II:
+Model II seeks to remove the limitations of Model I. It abandons the SESPS platform for classical [Simscape](https://www.mathworks.com/products/simscape.html#:~:text=Simscape%E2%84%A2%20enables%20you%20to,diagrams%20and%20other%20modeling%20paradigms.), which allows for the modelling of multi-domain systems. This can
 
 ### Model III:
 
