@@ -34,6 +34,8 @@ We have created three separate models on Simulink for the BCEVC. Each model is s
 
 ### Model III:
 
+## Simulation Results:
+
 ## Discussion and Contact Information:
 
 ## References
