@@ -18,7 +18,7 @@ The values of the capacitance (C) and inductance (L) control the voltage and cur
 Next is to figure out the model of BEV voltage. The battery of the EV modeled in this project is modeled after the Tesla Model S battery. The Tesla Model S consists of 16 modules in series, where each module consists of 74 submodules in parallel, and each submodule consists of 6 [Panasonic NCR18650B](https://eu.nkon.nl/panasonic-ncr18650b-made-in-japan.html) battery cells. As seen from the data sheet of the Panasonic NCR18650B battery cell, each cell has a nominal voltage of 3.6V and the rated capacity is 3.250Ah [2]. As such it can be shown that the nominal voltage of the Tesla Model S battery consists of 346V and its capacity is 345Ah. 
 
 ### Control 
-The current flowing to the BEV is controlled through PID control of the inductor current as shown in Fig. 2. The reference current for the BEV is set to 50A in the model, however this value maybe increased or decreased depending on application. The parameters for the PID were found from the Frequency Response Based PID Tuner from the Simulink Control Design toolbox. The optimal parameters were found to be approximately Kp = 0.007, Ki = 10.5, Kd = 0. The measurement delay block at the feedback of the inductor current serves the purpose of avoiding an [algebraic loop](https://www.mathworks.com/help/simulink/ug/algebraic-loops.html), which would slow down simulation speed drastically.
+The current flowing to the BEV is controlled through PID control of the inductor current. The reference current for the BEV is set to 50A in the model, however this value maybe increased or decreased depending on application. The parameters for the PID were found from the Frequency Response Based PID Tuner from the Simulink Control Design toolbox. The optimal parameters were found to be approximately Kp = 0.007, Ki = 10.5, Kd = 0. The measurement delay block at the feedback of the inductor current serves the purpose of avoiding an [algebraic loop](https://www.mathworks.com/help/simulink/ug/algebraic-loops.html), which would slow down simulation speed drastically.
 
 ### Thermal Modelling:
 
@@ -37,7 +37,21 @@ We have created three separate models on Simulink for the BCEVC. Each model is s
 ## Simulation Results:
 
 ## Discussion and Contact Information:
+If anyone has any comments/questions on the models. Please check out the Discussions section and put your comment/question there so everyone can benefit.
 
+If anyone wants to collaborate on any future project, see our contact information below.
+
+Amr Marey:
+Email: amarey@ualberta.ca
+LinkedIn: https://www.linkedin.com/in/amrmarey22/
+
+Ahsan Elahi: 
+Email: aelahi@ualberta.ca
+LinkedIn: https://www.linkedin.com/in/ahsan-elahi-757b1414a/
+
+
+### Thank you for checking out our portable EV charger design. We hope that our work can contribute to global shift to renewable energy sources.
 ## References
 [1] - 
+
 [2] -  
