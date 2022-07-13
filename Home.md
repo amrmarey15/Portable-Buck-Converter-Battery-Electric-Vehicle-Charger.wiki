@@ -32,11 +32,10 @@ We have created three separate models on Simulink for the BCEVC. Each model is s
 Model I utilizes the [Simscape Electrical Specialized Power Systems (SESPS)](https://www.mathworks.com/help/physmod/sps/specialized-power-systems.html?s_tid=CRUX_lftnav) platform on Simulink to model the electrical behavior of buck converter power electronics charging circuit. While this model provides fast simulation speed, it does not include details on the other aspects such thermal analysis and the battery management system. 
 
 ### Model II:
-Model II seeks to remove the limitations of Model I. It abandons the SESPS platform for classical [Simscape](https://www.mathworks.com/products/simscape.html#:~:text=Simscape%E2%84%A2%20enables%20you%20to,diagrams%20and%20other%20modeling%20paradigms.), which allows for the modelling of multi-domain systems. This can
+Model II seeks to remove the limitations of Model I. It abandons the SESPS platform for classical [Simscape](https://www.mathworks.com/products/simscape.html#:~:text=Simscape%E2%84%A2%20enables%20you%20to,diagrams%20and%20other%20modeling%20paradigms.), which allows for the modelling of multi-domain systems. This can provide a more advanced model that generates more detailed insight. However, the modelling speed is much slower. Model II provides thermal modelling and BMS modelling as well. However, it treats the EV battery as one large cell.
 
 ### Model III:
-
-## Simulation Results:
+Model III is identical to Model II. However, the EV battery is modeled with the same cell architecture as the Tesla Model S battery. This model is very slow to run.
 
 ## Discussion and Contact Information:
 If anyone has any comments/questions on the models. Please check out the Discussions section and put your comment/question there so everyone can benefit.
